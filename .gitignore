@@ -44,3 +44,6 @@ venv/
 .env
 __pycache__/
 *.pyc
+
+# Configuração do Firebase com credenciais (modelo em src/env/firebase.config.example.ts)
+src/env/firebase.config.ts
