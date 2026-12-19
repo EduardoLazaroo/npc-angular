@@ -107,7 +107,7 @@ Endpoints usados: `GET /npcs`, `GET /npc/:name`, `POST /register_npc`, `POST /se
 
 ## Autor
 
-**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaro666/)
+**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaroo/)
 
 ## Licença
 
