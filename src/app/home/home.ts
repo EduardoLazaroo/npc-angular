@@ -65,8 +65,7 @@ export class Home {
 
   registerNPC() {
     this.api.registerNPC(this.newNPC).subscribe({
-      next: (res) => {
-        console.log(res);
+      next: () => {
         this.loadNPCs();
         this.newNPC = {};
       },
@@ -149,8 +148,6 @@ searchNPC() {
 
   this.api.searchNPC(this.searchTerm).subscribe({
     next: (npc) => {
-      console.log('NPC gerado:', npc);
-
       this.newNPC = {
         name: npc.name || '',
         origin_world: npc.origin_world || '',
@@ -164,7 +161,6 @@ searchNPC() {
         known_for: npc.known_for || '',
         catchphrase: npc.catchphrase || '',
         backstory: npc.backstory || '',
-        // avatar_url e tags
         avatar_url: npc.avatar_url || '',
         tags: npc.tags || []
       };
